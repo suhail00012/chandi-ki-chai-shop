@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-label="Video thumbnail — chai being poured into a glass with steam">
+  <defs>
+    <linearGradient id="bgV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04120c"/>
+      <stop offset="0.5" stop-color="#082117"/>
+      <stop offset="1" stop-color="#030d08"/>
+    </linearGradient>
+    <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0a04a"/>
+      <stop offset="0.35" stop-color="#b96a1c"/>
+      <stop offset="1" stop-color="#6d3409"/>
+    </linearGradient>
+    <linearGradient id="chaiStream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6c877"/>
+      <stop offset="1" stop-color="#b96a1c"/>
+    </linearGradient>
+    <linearGradient id="glassEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#cfdcd3" stop-opacity="0.8"/>
+      <stop offset="0.5" stop-color="#f4f7f2" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#cfdcd3" stop-opacity="0.8"/>
+    </linearGradient>
+    <radialGradient id="glowV" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f6b21b" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#f6b21b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurV"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+
+  <rect width="800" height="640" fill="url(#bgV)"/>
+  <ellipse cx="400" cy="330" rx="330" ry="250" fill="url(#glowV)"/>
+
+  <g opacity="0.45" stroke="#1d4833" stroke-width="2">
+    <path d="M0 480h800"/>
+    <path d="M120 480v160M680 480v160"/>
+  </g>
+
+  <g>
+    <circle cx="150" cy="120" r="90" fill="#f6b21b" opacity="0.06" filter="url(#blurV)"/>
+    <circle cx="660" cy="180" r="110" fill="#f6b21b" opacity="0.05" filter="url(#blurV)"/>
+    <g fill="#e9f2d9" opacity="0.4">
+      <circle cx="96" cy="72" r="2"/>
+      <circle cx="210" cy="150" r="1.6"/>
+      <circle cx="700" cy="88" r="2.2"/>
+      <circle cx="600" cy="240" r="1.5"/>
+      <circle cx="90" cy="300" r="1.7"/>
+    </g>
+  </g>
+
+  <g>
+    <path d="M236 150c-30-30-22-70 6-86 6 26 22 34 22 62 0 20-12 34-28 34z" fill="#204634" opacity="0.9"/>
+    <path d="M520 158c-26-24-18-58 6-72 5 22 18 28 18 52 0 16-10 28-24 28z" fill="#204634" opacity="0.7"/>
+  </g>
+
+  <g>
+    <ellipse cx="400" cy="548" rx="260" ry="40" fill="#020a06" opacity="0.75"/>
+    <ellipse cx="400" cy="548" rx="150" ry="20" fill="#0d2f20" opacity="0.8"/>
+  </g>
+
+  <g>
+    <path d="M330 300h150l-16 214a26 26 0 0 1-26 24h-66a26 26 0 0 1-26-24z" fill="url(#glassEdge)" opacity="0.28"/>
+    <path d="M342 344h126l-13 168a18 18 0 0 1-18 17h-64a18 18 0 0 1-18-17z" fill="url(#tea)"/>
+    <path d="M330 300h150l-16 214a26 26 0 0 1-26 24h-66a26 26 0 0 1-26-24z" fill="none" stroke="url(#glassEdge)" stroke-width="5"/>
+    <ellipse cx="405" cy="344" rx="63" ry="12" fill="#f0c079" opacity="0.55"/>
+    <path d="M356 330c-8-22 14-26 6-52M400 326c-8-24 16-28 8-58M444 330c-8-22 14-26 6-52" stroke="#e7e2d0" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.28"/>
+    <path d="M352 380c40 10 76 10 112-2" stroke="#f8dcac" stroke-width="4" fill="none" opacity="0.3" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <path d="M258 244c34-18 74-18 108 0" stroke="#2b6b47" stroke-width="5" fill="none" opacity="0.55"/>
+    <path d="M248 210h130" stroke="#2b6b47" stroke-width="4" opacity="0.35"/>
+    <g>
+      <path d="M276 206h64v-28c0-8-6-14-14-14h-36c-8 0-14 6-14 14z" fill="#c98a2c" transform="rotate(-28 308 190)"/>
+      <rect x="336" y="150" width="26" height="52" rx="6" fill="#8a5a26" transform="rotate(-28 349 176)"/>
+    </g>
+    <path d="M324 186c22 14 44 26 62 34" stroke="url(#chaiStream)" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M326 186c22 14 42 24 60 32" stroke="#f8dcac" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+  </g>
+
+  <g>
+    <circle cx="400" cy="300" r="44" fill="#f6b21b" opacity="0.16"/>
+    <path d="M385 282l34 18-34 18z" fill="#f6b21b"/>
+  </g>
+
+  <g opacity="0.5">
+    <rect x="70" y="70" width="120" height="34" rx="17" fill="#0b2619" stroke="#265840" stroke-width="2"/>
+    <circle cx="92" cy="87" r="5" fill="#ff7b7b"/>
+    <text x="106" y="92" fill="#e8dfc8" font-family="Poppins, sans-serif" font-size="13" letter-spacing="1.5">VIDEO</text>
+  </g>
+
+  <g opacity="0.4">
+    <path d="M110 596h580" stroke="#f6b21b" stroke-width="2"/>
+  </g>
+</svg>

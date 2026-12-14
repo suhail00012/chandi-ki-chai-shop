@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-label="Chandi Ki Chai counter with kettles, cups and the gold sign">
+  <defs>
+    <linearGradient id="bgC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071d14"/>
+      <stop offset="0.55" stop-color="#0b2a1c"/>
+      <stop offset="1" stop-color="#051510"/>
+    </linearGradient>
+    <linearGradient id="signC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9a516"/>
+      <stop offset="0.5" stop-color="#ffdf8a"/>
+      <stop offset="1" stop-color="#e9a516"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fa39a"/>
+      <stop offset="0.4" stop-color="#e2ebe4"/>
+      <stop offset="0.6" stop-color="#b7c6bd"/>
+      <stop offset="1" stop-color="#6c7f76"/>
+    </linearGradient>
+    <linearGradient id="counterTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b47a2f"/>
+      <stop offset="0.35" stop-color="#7a4a1d"/>
+      <stop offset="1" stop-color="#3c230e"/>
+    </linearGradient>
+    <radialGradient id="haloC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd873" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffd873" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurC"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+
+  <rect width="800" height="640" fill="url(#bgC)"/>
+
+  <g opacity="0.5" stroke="#1d4833" stroke-width="2">
+    <path d="M0 96h800M0 152h800M0 208h800" opacity="0.24"/>
+    <path d="M120 0v250M680 0v250" opacity="0.3"/>
+  </g>
+
+  <g>
+    <rect x="150" y="66" width="500" height="106" rx="12" fill="#0a2418" stroke="#265840" stroke-width="3"/>
+    <rect x="166" y="82" width="468" height="74" rx="8" fill="#0d2f20"/>
+    <text x="400" y="132" text-anchor="middle" fill="url(#signC)" font-family="Georgia, serif" font-size="42" letter-spacing="10">CHANDI KI CHAI</text>
+    <circle cx="150" cy="70" r="14" fill="url(#haloC)"/>
+    <circle cx="650" cy="70" r="14" fill="url(#haloC)"/>
+  </g>
+
+  <g>
+    <circle cx="128" cy="258" r="120" fill="url(#haloC)" filter="url(#blurC)" opacity="0.6"/>
+    <circle cx="672" cy="258" r="120" fill="url(#haloC)" filter="url(#blurC)" opacity="0.6"/>
+    <path d="M128 188v40M672 188v40" stroke="#204634" stroke-width="3"/>
+    <path d="M104 228h48l-10 26h-28z" fill="#f6b21b"/>
+    <path d="M648 228h48l-10 26h-28z" fill="#f6b21b"/>
+  </g>
+
+  <g>
+    <rect x="86" y="330" width="628" height="42" rx="10" fill="#0b2619"/>
+    <g fill="#f7f0dc" opacity="0.85">
+      <rect x="110" y="340" width="56" height="22" rx="5"/>
+      <rect x="182" y="340" width="76" height="22" rx="5"/>
+      <rect x="274" y="340" width="48" height="22" rx="5"/>
+    </g>
+    <g fill="#f2b21f" opacity="0.9">
+      <rect x="338" y="340" width="64" height="22" rx="5"/>
+      <rect x="418" y="340" width="88" height="22" rx="5"/>
+    </g>
+    <g fill="#f7f0dc" opacity="0.85">
+      <rect x="522" y="340" width="58" height="22" rx="5"/>
+      <rect x="596" y="340" width="92" height="22" rx="5"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="76" y="424" width="648" height="28" rx="8" fill="url(#counterTop)"/>
+    <rect x="76" y="452" width="648" height="112" rx="6" fill="#101f17"/>
+    <rect x="76" y="452" width="648" height="14" fill="#1c3927"/>
+    <g stroke="#0a1710" stroke-width="3" opacity="0.8">
+      <path d="M76 486h648M76 528h648"/>
+      <path d="M292 466v98M508 466v98"/>
+    </g>
+    <rect x="240" y="494" width="120" height="46" rx="7" fill="#0b2619" stroke="#265840" stroke-width="2"/>
+    <text x="300" y="524" text-anchor="middle" fill="#f2b21f" font-family="Georgia, serif" font-size="17" letter-spacing="3">₹25</text>
+    <rect x="440" y="494" width="120" height="46" rx="7" fill="#0b2619" stroke="#265840" stroke-width="2"/>
+    <text x="500" y="524" text-anchor="middle" fill="#f2b21f" font-family="Georgia, serif" font-size="17" letter-spacing="3">₹30</text>
+  </g>
+
+  <g>
+    <ellipse cx="238" cy="418" rx="58" ry="9" fill="#030b07" opacity="0.55"/>
+    <path d="M196 366h84v34a24 24 0 0 1-24 24h-36a24 24 0 0 1-24-24z" fill="url(#steel)"/>
+    <rect x="206" y="352" width="64" height="16" rx="7" fill="#7e9188"/>
+    <path d="M280 376h12a16 16 0 0 1 0 32h-12" fill="none" stroke="#aebdb3" stroke-width="8"/>
+    <path d="M208 346c-6-14 10-18 4-32M232 344c-6-14 10-18 4-32M256 346c-6-14 10-18 4-32" stroke="#dfe9df" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.35"/>
+  </g>
+
+  <g>
+    <ellipse cx="580" cy="418" rx="46" ry="8" fill="#030b07" opacity="0.55"/>
+    <path d="M548 380h64v20a22 22 0 0 1-22 22h-20a22 22 0 0 1-22-22z" fill="#c98a2c"/>
+    <path d="M612 384h9a13 13 0 0 1 0 26h-9" fill="none" stroke="#c98a2c" stroke-width="7"/>
+    <ellipse cx="580" cy="380" rx="32" ry="7" fill="#2a1808"/>
+  </g>
+
+  <g>
+    <path d="M356 392h24v10h-24z" fill="#c9c2ae"/>
+    <path d="M348 370h40l-5 22h-30z" fill="#f7f0dc"/>
+    <path d="M360 348c-3-8 4-10 2-18M374 348c-3-8 4-10 2-18" stroke="#8ea892" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <g>
+    <path d="M430 396h26v8h-26z" fill="#c9c2ae"/>
+    <path d="M422 376h42l-5 20h-32z" fill="#f2b21f"/>
+    <path d="M434 354c-3-8 4-10 2-18M450 354c-3-8 4-10 2-18" stroke="#8ea892" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <g>
+    <rect x="466" y="330" width="66" height="94" rx="8" fill="#0d2f20" stroke="#265840" stroke-width="2"/>
+    <g fill="#f7f0dc" opacity="0.8">
+      <circle cx="486" cy="352" r="7"/>
+      <circle cx="510" cy="352" r="7"/>
+      <circle cx="486" cy="372" r="7"/>
+      <circle cx="510" cy="372" r="7"/>
+    </g>
+    <rect x="478" y="392" width="42" height="4" rx="2" fill="#f2b21f" opacity="0.7"/>
+    <rect x="478" y="402" width="42" height="4" rx="2" fill="#f2b21f" opacity="0.4"/>
+  </g>
+
+  <g opacity="0.35">
+    <path d="M110 604h580" stroke="#f6b21b" stroke-width="2"/>
+  </g>
+</svg>
