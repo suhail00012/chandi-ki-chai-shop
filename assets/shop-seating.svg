@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-label="Chai ki baithak — wooden bench, low table and warm bulbs">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#082117"/>
+      <stop offset="0.62" stop-color="#0b2b1d"/>
+      <stop offset="1" stop-color="#06170f"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123322"/>
+      <stop offset="1" stop-color="#061710"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a5a26"/>
+      <stop offset="0.6" stop-color="#5f3a16"/>
+      <stop offset="1" stop-color="#3a220c"/>
+    </linearGradient>
+    <linearGradient id="woodDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4c2d10"/>
+      <stop offset="1" stop-color="#2a1808"/>
+    </linearGradient>
+    <radialGradient id="bulbGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd873" stop-opacity="0.75"/>
+      <stop offset="0.55" stop-color="#ffc94a" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffc94a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampPool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffce5f" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffce5f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+
+  <rect width="800" height="640" fill="url(#wall)"/>
+  <rect y="436" width="800" height="204" fill="url(#floor)"/>
+
+  <g opacity="0.35" stroke="#2b6b47" stroke-width="2">
+    <path d="M0 436h800"/>
+    <path d="M0 468h800" opacity="0.5"/>
+    <path d="M0 506h800" opacity="0.3"/>
+    <path d="M0 552h800" opacity="0.2"/>
+  </g>
+
+  <g>
+    <circle cx="190" cy="150" r="150" fill="url(#bulbGlow)"/>
+    <circle cx="610" cy="130" r="130" fill="url(#bulbGlow)"/>
+    <path d="M190 0v96M610 0v76" stroke="#204634" stroke-width="3"/>
+    <path d="M180 96h20l-10 26z" fill="#f6b21b"/>
+    <path d="M600 76h20l-10 26z" fill="#f6b21b"/>
+    <circle cx="190" cy="128" r="7" fill="#ffe9a8"/>
+    <circle cx="610" cy="110" r="6" fill="#ffe9a8"/>
+  </g>
+
+  <g opacity="0.9">
+    <rect x="60" y="196" width="180" height="118" rx="8" fill="#0e2f20" stroke="#1f4c36" stroke-width="2"/>
+    <g fill="none" stroke="#f6b21b" stroke-width="3" opacity="0.75">
+      <path d="M96 278c14-22 30-22 44 0"/>
+      <path d="M150 278c14-22 30-22 44 0"/>
+      <path d="M96 246h44M150 246h44"/>
+    </g>
+    <text x="150" y="228" text-anchor="middle" fill="#e8dfc8" font-family="Georgia, serif" font-size="15" letter-spacing="2">CHAI</text>
+
+    <rect x="588" y="180" width="152" height="150" rx="8" fill="#0e2f20" stroke="#1f4c36" stroke-width="2"/>
+    <g stroke="#f6b21b" stroke-width="2.4" fill="none" opacity="0.7">
+      <circle cx="630" cy="212" r="16"/>
+      <path d="M614 212h-12a10 10 0 0 1 0-20h6"/>
+      <path d="M620 236c0 22-20 26-20 44h50c0-16-16-22-16-44"/>
+      <path d="M668 206c0-8 8-8 8-16M684 206c0-8 8-8 8-16"/>
+    </g>
+    <text x="664" y="300" text-anchor="middle" fill="#e8dfc8" font-family="Georgia, serif" font-size="13" letter-spacing="2">GARAM</text>
+  </g>
+
+  <ellipse cx="400" cy="486" rx="280" ry="56" fill="url(#lampPool)"/>
+
+  <g>
+    <rect x="132" y="384" width="536" height="20" rx="8" fill="url(#wood)"/>
+    <rect x="132" y="404" width="536" height="12" rx="6" fill="#2c1a09"/>
+    <g fill="url(#woodDark)">
+      <rect x="172" y="414" width="34" height="86" rx="5"/>
+      <rect x="596" y="414" width="34" height="86" rx="5"/>
+      <rect x="384" y="416" width="30" height="76" rx="5"/>
+    </g>
+    <g fill="url(#woodDark)" opacity="0.8">
+      <rect x="192" y="330" width="14" height="56" rx="4"/>
+      <rect x="196" y="318" width="86" height="16" rx="7"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="286" y="452" width="228" height="16" rx="7" fill="url(#wood)"/>
+    <g fill="url(#woodDark)">
+      <rect x="304" y="468" width="14" height="64" rx="4"/>
+      <rect x="482" y="468" width="14" height="64" rx="4"/>
+    </g>
+    <g>
+      <path d="M330 438h58l-6 18h-46z" fill="#f2b21f"/>
+      <path d="M386 442h10a8 8 0 0 1 0 16h-8" fill="none" stroke="#f2b21f" stroke-width="5"/>
+      <path d="M336 412c-3-8 5-10 2-18M352 412c-3-8 5-10 2-18M368 412c-3-8 5-10 2-18" stroke="#8ea892" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+    </g>
+    <g>
+      <rect x="430" y="440" width="46" height="14" rx="6" fill="#f7f0dc"/>
+      <circle cx="444" cy="430" r="8" fill="#f7f0dc"/>
+      <circle cx="462" cy="430" r="8" fill="#f7f0dc"/>
+      <rect x="442" y="452" width="22" height="4" rx="2" fill="#c9c2ae"/>
+    </g>
+  </g>
+
+  <g>
+    <path d="M622 436c0-24 16-40 38-40s38 16 38 40z" fill="#17452c"/>
+    <path d="M660 398v-30" stroke="#2b6b47" stroke-width="5"/>
+    <path d="M650 376c-13 0-22-9-22-21 13 0 22 9 22 21zM672 370c14 0 24-9 24-22-14 0-24 9-24 22z" fill="#2f7a51"/>
+    <rect x="612" y="434" width="96" height="14" rx="7" fill="#0d2819"/>
+  </g>
+
+  <g>
+    <path d="M78 456c0-18 12-30 28-30s28 12 28 30z" fill="#17452c"/>
+    <path d="M106 428v-24" stroke="#2b6b47" stroke-width="4"/>
+    <path d="M98 410c-10 0-17-7-17-16 10 0 17 7 17 16z" fill="#2f7a51"/>
+    <rect x="70" y="454" width="72" height="12" rx="6" fill="#0d2819"/>
+  </g>
+
+  <g opacity="0.4">
+    <path d="M120 596h560" stroke="#f6b21b" stroke-width="2"/>
+  </g>
+</svg>
